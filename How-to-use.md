@@ -57,12 +57,12 @@ Possible tags are :
 
 `nomsf` - Search only exploits that use / don't use Metasploit Framework.
 
-`_print` - Switch to print or not a table with results.
+`_print` - Switch to print a table with results.
 
 
 ## Returns
 
-returns a list of the exploits' information using this template :
+Returns a list of the exploits' information using this template :
 
 [id, description, type, platform, date_published, verified, tag_if_any, author, link]
 
@@ -84,4 +84,32 @@ gitlab_14_9 = pyxploitdb.searchEDB("Gitlab 14.9", platform="ruby", _print=False)
 import pyxploitdb
 
 python_exploits = pyxploitdb.searchEDB(platform="python", nb_results=15)
+```
+
+***
+
+# searchCVE()
+
+## General overview
+
+_**searchCVE**_ is a function that gathers information about a CVE on exploit-db.com. It uses a get request with only the CVE field, because a CVE being unique, using filters is not helpful.
+
+## Arguments
+
+`cve` - The CVE to search. The argument can be given in 2 different forms : CVE-1234-1234 or 1234-1234.
+
+## Returns
+
+Returns a list of the CVE's characteristics using this template :
+
+[id, description, type, platform, date_published, verified, tag_if_any, author, link]
+
+## Practical
+
+### Searching for Eternal Blue POC.
+
+```python
+import pyxploitdb
+
+eternal_blue = pyxploitdb.searchCVE("CVE-2017-0144")
 ```
