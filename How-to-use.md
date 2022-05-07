@@ -1,4 +1,4 @@
-# How to use : searchEDB()
+# searchEDB()
 
 ## General overview
 
