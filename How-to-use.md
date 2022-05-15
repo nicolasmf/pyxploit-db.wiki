@@ -64,7 +64,7 @@ Possible tags are :
 
 Returns a list of the exploits' information using this template :
 
-[id, description, type, platform, date_published, verified, tag_if_any, author, link]
+[id, description, type, platform, date_published, verified, port, tag_if_any, author, link]
 
 If multiple exploits are found, returns a list of lists.
 
