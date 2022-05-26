@@ -22,7 +22,7 @@ def searchEDB(
     hasapp: bool = "",
     nomsf: bool = "",
     _print: bool = False,
-) -> list:
+) -> list[Exploit]:
 ```
 
 `title` - The title or description of the exploit.
