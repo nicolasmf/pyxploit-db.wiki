@@ -62,11 +62,8 @@ Possible tags are :
 
 ## Returns
 
-Returns a list of the exploits' information using this template :
+Returns a list of Exploit object(s).
 
-[id, description, type, platform, date_published, verified, port, tag_if_any, author, link]
-
-If multiple exploits are found, returns a list of lists.
 
 ## Practical
 
@@ -100,9 +97,7 @@ _**searchCVE**_ is a function that gathers information about a CVE on exploit-db
 
 ## Returns
 
-Returns a list of the CVE's characteristics using this template :
-
-[id, description, type, platform, date_published, verified, tag_if_any, author, link]
+Returns a list of Exploit object(s).
 
 ## Practical
 
